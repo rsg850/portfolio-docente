@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Referencias bibliográficas citadas en el portafolio docente de Raúl Suárez García, en formato APA 7.">
+  <title>Bibliografía · Raúl Suárez García</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Raúl Suárez <em>García</em></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos/index.html">Proyectos</a></li>
+        <li><a href="reflexion.html">Reflexión</a></li>
+        <li><a href="bibliografia.html" class="is-current">Bibliografía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-head">
+      <p class="page-eyebrow">Sección · 06</p>
+      <h1 class="page-title">Referencias <em>bibliográficas</em></h1>
+      <p class="page-lead">Fuentes citadas a lo largo del portafolio, organizadas en formato APA 7. Incluye literatura académica de referencia y los dos libros divulgativos utilizados en el proyecto del podcast.</p>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <span class="section-num">i</span>
+        <h2 class="section-title">Literatura académica</h2>
+      </div>
+
+      <ol class="refs">
+        <li>Acevedo-Díaz, J. A., Vázquez-Alonso, Á., y Manassero-Mas, M. A. (2005). Naturaleza de la ciencia y educación científica para la participación ciudadana. Una revisión crítica. <em>Revista Eureka sobre Enseñanza y Divulgación de las Ciencias</em>, 2(2), 121-140.</li>
+
+        <li>Ausubel, D. P. (1968). <em>Educational psychology: A cognitive view</em>. Holt, Rinehart and Winston.</li>
+
+        <li>Kortland, J. H. (2005). <em>Physics in personal, social and scientific contexts. A retrospective view on the Dutch Physics Curriculum Development Project PLON</em>. Utrecht University.</li>
+
+        <li>Marchán-Carvajal, I., y Sanmartí, N. (2015). Criterios para el diseño de unidades didácticas contextualizadas. <em>Educación Química</em>, 26(4), 267-274.</li>
+
+        <li>Matthews, M. R. (1994). <em>Science teaching: The role of history and philosophy of science</em>. Routledge.</li>
+
+        <li>Novak, J. D., y Gowin, D. B. (1984). <em>Learning how to learn</em>. Cambridge University Press.</li>
+
+        <li>Posner, G. J., Strike, K. A., Hewson, P. W., y Gertzog, W. A. (1982). Accommodation of a scientific conception: Toward a theory of conceptual change. <em>Science Education</em>, 66(2), 211-227.</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <span class="section-num">ii</span>
+        <h2 class="section-title">Lecturas divulgativas utilizadas en aula</h2>
+      </div>
+
+      <ol class="refs">
+        <li>Blanco-Laserna, L. (2008). <em>Arquímedes, el despistado</em>. El Rompecabezas. (Colección Sabelotod@s).</li>
+
+        <li>Cuvi, N. (2010). <em>Newton, el de la gravedad</em>. El Rompecabezas. (Colección Sabelotod@s).</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Raúl Suárez García · Portafolio docente</span>
+      <span><a href="contacto.html">Contacto</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const total = h.scrollHeight - h.clientHeight;
+      const pct = (h.scrollTop / total) * 100;
+      progress.style.width = pct + '%';
+    });
+  </script>
+
+</body>
+</html>

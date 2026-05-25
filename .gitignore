@@ -1,0 +1,23 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Archivos temporales
+*.tmp
+*.bak
+~$*
+
+# Backups del CV antiguo si quedaron por ahí
+cv-OLD.pdf
+cv-raul-suarez-NUEVO.pdf
+
+# CV antiguo con datos personales — no subir
+assets/evidencias/CV Raul Suarez ORIGINAL.docx
+assets/_cv.html

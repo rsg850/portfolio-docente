@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyectos seleccionados — Portafolio docente de Raúl Suárez García.">
+  <title>Proyectos · Raúl Suárez García</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Raúl Suárez <em>García</em></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="index.html" class="is-current">Proyectos</a></li>
+        <li><a href="../reflexion.html">Reflexión</a></li>
+        <li><a href="../bibliografia.html">Bibliografía</a></li>
+        <li><a href="../contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-head">
+      <p class="page-eyebrow">Sección · 03</p>
+      <h1 class="page-title">Tres proyectos, una <em>misma línea</em>.</h1>
+      <p class="page-lead">He seleccionado tres actividades que, en niveles educativos y registros muy distintos, comparten una columna vertebral común: la Historia de la Ciencia, el cambio conceptual y la contextualización como puntos de apoyo para que el aprendizaje se sostenga.</p>
+    </header>
+
+    <section class="section">
+      <div class="project-list">
+
+        <a href="podcast.html" class="project-card">
+          <span class="project-card-num">Proyecto 01</span>
+          <h2 class="project-card-title">La voz de la <em>ciencia</em>: Newton y Arquímedes en podcast</h2>
+          <p class="project-card-meta">
+            <span>4.º ESO</span><span>IES La Marina</span><span>Curso 2024-2025</span>
+          </p>
+          <p class="project-card-excerpt">Un ABP en tres fases con lectura paralela de biografías históricas, guion de entrevista por grupos y producción de podcast. La actividad que más disfruté diseñando el curso pasado y la que más me obligó a repensar el papel de la IA generativa en el aula.</p>
+          <span class="project-card-cta">Leer reflexión completa →</span>
+        </a>
+
+        <a href="plon.html" class="project-card">
+          <span class="project-card-num">Proyecto 02</span>
+          <h2 class="project-card-title">La paradoja de la <em>movilidad</em>: una unidad PLON sobre baterías de ion-litio</h2>
+          <p class="project-card-meta">
+            <span>2.º Bachillerato · Química</span><span>Máster UNIR</span><span>Curso 2025-2026</span>
+          </p>
+          <p class="project-card-excerpt">Propuesta didáctica construida sobre el modelo holandés PLON. Aprovecha una pregunta cotidiana del alumnado para introducir redox, celdas galvánicas y cinética en clave CTSA, con producto auténtico y feria de tecnología sostenible.</p>
+          <span class="project-card-cta">Leer reflexión completa →</span>
+        </a>
+
+        <a href="tfm.html" class="project-card">
+          <span class="project-card-num">Proyecto 03</span>
+          <h2 class="project-card-title">Fuerzas en <em>acción</em>: TFM sobre Leyes de Newton con simuladores propios</h2>
+          <p class="project-card-meta">
+            <span>4.º ESO · Física</span><span>Máster UNIR</span><span>Curso 2025-2026</span>
+          </p>
+          <p class="project-card-excerpt">Trabajo Fin de Máster que articula Historia de la Ciencia, V heurística de Gowin y cuatro simuladores HTML5 desarrollados para confrontar las ideas previas más frecuentes sobre fuerza, inercia, gravedad y reacción.</p>
+          <span class="project-card-cta">Leer reflexión completa →</span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Raúl Suárez García · Portafolio docente</span>
+      <span><a href="../contacto.html">Contacto</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const total = h.scrollHeight - h.clientHeight;
+      const pct = (h.scrollTop / total) * 100;
+      progress.style.width = pct + '%';
+    });
+  </script>
+
+</body>
+</html>

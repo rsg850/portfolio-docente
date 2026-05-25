@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto profesional y redes de Raúl Suárez García, profesor de Física y Química.">
+  <title>Contacto · Raúl Suárez García</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Raúl Suárez <em>García</em></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos/index.html">Proyectos</a></li>
+        <li><a href="reflexion.html">Reflexión</a></li>
+        <li><a href="bibliografia.html">Bibliografía</a></li>
+        <li><a href="contacto.html" class="is-current">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-head">
+      <p class="page-eyebrow">Sección · 05</p>
+      <h1 class="page-title">Contacto y <em>red profesional</em></h1>
+      <p class="page-lead">Vías para escribirme y comunidades de práctica docente en las que participo.</p>
+    </header>
+
+    <section class="section">
+      <div class="contact-grid">
+
+        <div class="contact-row">
+          <span class="contact-label">Correo profesional</span>
+          <span class="contact-value"><a href="mailto:rsuarezg01@educantabria.es">rsuarezg01@educantabria.es</a></span>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Centro actual</span>
+          <span class="contact-value">
+            IES La Albericia
+            <span class="ref-note">Santander · Cantabria · Curso 2025-2026</span>
+          </span>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Proyecto público</span>
+          <span class="contact-value">
+            <a href="https://rsg850.github.io/tfm-fuerzas-en-accion/" target="_blank" rel="noopener">Simuladores del TFM <em>Fuerzas en Acción</em></a>
+            <span class="ref-note">Acceso directo a la web del proyecto</span>
+          </span>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Comunidad de práctica</span>
+          <span class="contact-value">
+            Seminario <em>Mejora del uso del laboratorio de Física y Química en el aula</em>
+            <span class="ref-note">Coordinador · CEP de Torrelavega · 2024-2026</span>
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Raúl Suárez García · Portafolio docente</span>
+      <span><a href="mailto:rsuarezg01@educantabria.es">Escribirme</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const total = h.scrollHeight - h.clientHeight;
+      const pct = (h.scrollTop / total) * 100;
+      progress.style.width = pct + '%';
+    });
+  </script>
+
+</body>
+</html>

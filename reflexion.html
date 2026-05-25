@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reflexión final sobre el aprendizaje del máster y metas docentes. Portafolio de Raúl Suárez García.">
+  <title>Reflexión · Raúl Suárez García</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Raúl Suárez <em>García</em></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos/index.html">Proyectos</a></li>
+        <li><a href="reflexion.html" class="is-current">Reflexión</a></li>
+        <li><a href="bibliografia.html">Bibliografía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-head">
+      <p class="page-eyebrow">Sección · 04</p>
+      <h1 class="page-title">Reflexión sobre el <em>aprendizaje</em> y metas docentes</h1>
+      <p class="page-lead">Qué me llevo del máster, qué innovación pondría en marcha de inmediato y cómo entiendo la colaboración con otros docentes.</p>
+    </header>
+
+    <section class="section">
+      <div class="prose">
+        <p>El máster me ha servido sobre todo para poner nombre a lo que ya hacía en clase sin saber cómo se llamaba. Antes aplicaba ABP, Historia de la Ciencia o cambio conceptual por intuición; ahora sé que existen, que tienen autores detrás y que se pueden combinar con coherencia. Eso se va a notar en mis programaciones del próximo curso: los simuladores del TFM ya los voy a meter en 4.º de ESO, y la unidad PLON sobre baterías de ion-litio la guardo para la primera vez que me toque dar 2.º de Bachillerato.</p>
+
+        <p>Si me preguntan por la innovación que pondría en marcha de inmediato, no tengo dudas: <strong>aplicar el modelo PLON en aula</strong>. Y no por innovar en sí, sino porque me convence el cambio de orden que propone — empezar por la pregunta del alumno y dejar la teoría para cuando esa pregunta ya está ahí. Es un giro pequeño pero importante en cómo se planifica una unidad.</p>
+
+        <p>En cuanto a colaboración con otros docentes, mi red más estable ahora mismo es el seminario <em>Mejora del uso del laboratorio de Física y Química en el aula</em>, que coordino en el CEP de Torrelavega desde 2024. Llevamos dos ediciones y la intención es seguir con una tercera el curso que viene. No busco saltar a redes más grandes ni a congresos. Lo que me funciona es esto: juntarnos un grupo de profesores de FQ de Cantabria, compartir lo que cada uno está probando en su instituto, salir con materiales nuevos e ideas concretas, y volver al aula a probarlas. Es un ritmo lento, pero es lo más útil que he encontrado hasta ahora.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Raúl Suárez García · Portafolio docente</span>
+      <span><a href="contacto.html">Contacto</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const total = h.scrollHeight - h.clientHeight;
+      const pct = (h.scrollTop / total) * 100;
+      progress.style.width = pct + '%';
+    });
+  </script>
+
+</body>
+</html>

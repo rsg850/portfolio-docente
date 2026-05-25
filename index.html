@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio docente de Raúl Suárez García — Profesor de Física y Química en Cantabria. Didáctica del cambio conceptual e Historia de la Ciencia.">
+  <title>Raúl Suárez García · Portafolio docente</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="progress" id="progress"></div>
+
+  <!-- Navegación -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Raúl Suárez <em>García</em></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="is-current">Inicio</a></li>
+        <li><a href="proyectos/index.html">Proyectos</a></li>
+        <li><a href="reflexion.html">Reflexión</a></li>
+        <li><a href="bibliografia.html">Bibliografía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <header class="hero hero-with-photo">
+      <div class="hero-text">
+        <p class="hero-tag">Portafolio docente · 2025 — 2026</p>
+        <h1 class="hero-name">Raúl Suárez<br><em>García</em></h1>
+        <p class="hero-role">Profesor de Física y Química. Didáctica del cambio conceptual e Historia de la Ciencia.</p>
+      </div>
+      <img src="assets/foto-raul.jpg" alt="Retrato de Raúl Suárez García" class="hero-photo">
+    </header>
+
+    <!-- 01 — SOBRE MÍ -->
+    <section class="section" id="sobre-mi">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">Sobre mí</h2>
+      </div>
+
+      <div class="prose">
+        <p>Soy físico de formación — graduado en la Universidad de Cantabria en 2015 — y profesor de Física y Química en Secundaria desde 2020. Hasta hoy he pasado por seis institutos de Cantabria (Laredo, Santoña, Santander y Santa Cruz de Bezana), impartiendo Física y Química desde 2.º de ESO hasta 1.º de Bachillerato, y Física en 2.º de Bachillerato. Este curso 2025-2026 estoy en el <strong>IES La Albericia</strong>, en Santander.</p>
+
+        <p>En paralelo a las clases, llevo años acumulando formación específica — más de <strong>579 horas certificadas</strong> por la Consejería de Educación de Cantabria — sobre todo en didáctica de las ciencias, comunicación científica, alfabetización crítica en IA y trabajo de laboratorio. Desde 2024 coordino el seminario <em>Mejora del uso del laboratorio de Física y Química en el aula</em> en el CEP de Torrelavega, ya en su segunda edición.</p>
+
+        <p>Estoy cursando además el <strong>Máster Universitario en Didáctica de la Física y la Química</strong> en la UNIR (2025-2026). Mi Trabajo Fin de Máster, dirigido por la Dra. María Larriva Hormigos, plantea una secuencia didáctica para enseñar las Leyes de Newton en 4.º de ESO combinando Historia de la Ciencia, V heurística de Gowin y simuladores interactivos diseñados para confrontar ideas previas.</p>
+
+        <a href="assets/cv-raul-suarez.pdf" class="cv-link" target="_blank" rel="noopener">
+          Descargar CV en PDF
+        </a>
+      </div>
+    </section>
+
+    <!-- 02 — VISIÓN DE LA EDUCACIÓN -->
+    <section class="section" id="vision">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Mi visión de la educación</h2>
+      </div>
+
+      <div class="prose">
+        <blockquote>
+          La Física y la Química son, ante todo, una manera de entender el mundo.
+        </blockquote>
+
+        <p>Lo que intento transmitir a mis alumnos es que estar en un instituto no consiste en encadenar exámenes hasta aprobar una asignatura. Lo importante es aprender — no solo contenidos, también a razonar como un científico, a conectar lo que estudian entre sí y con la realidad cotidiana que viven fuera del aula.</p>
+
+        <p>Una vez que el código de la Física y la Química se interioriza, el mundo se ve distinto: se aprecia mejor, se navega mejor y, sobre todo, se está más protegido frente a la inundación de pseudociencias y bulos que cualquier alumno tiene hoy a un clic de distancia. Esa alfabetización científica, entendida como vacuna intelectual, es probablemente lo más valioso que la asignatura puede ofrecer.</p>
+
+        <p>No comparto la idea de que toda clase deba ser divertida o llamativa para que el aprendizaje suceda. La Física y la Química exigen procesos mentales que pasan por mecanizar, repetir y asentar contenidos, y eso no siempre apetece. Una buena puesta en escena ayuda, sin duda, pero no debería sustituir al trabajo serio. Y, sobre todo, no resuelve lo que sí veo cada vez más en mis aulas: alumnos con muy poca capacidad de atención sostenida, dificultades crecientes de comprensión oral y escrita, y un grado de sobreestimulación por móviles y redes sociales que condiciona cualquier intento de enseñar. <strong>Sin atención y sin comprensión lectora, da igual cómo de bien diseñes una secuencia didáctica: el aprendizaje no llega.</strong></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Raúl Suárez García · Portafolio docente</span>
+      <span><a href="contacto.html">Contacto</a></span>
+    </div>
+  </footer>
+
+  <!-- Scroll progress -->
+  <script>
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const total = h.scrollHeight - h.clientHeight;
+      const pct = (h.scrollTop / total) * 100;
+      progress.style.width = pct + '%';
+    });
+  </script>
+
+</body>
+</html>
